@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Marcus Bellweather, and today I will be talking about building a municipal fiber network. I am going to share what we learned building a municipal fiber network for the city of Port Alder. High-speed internet is now considered essential infrastructure, much like water or electricity.
+
+Here is where it gets interesting. Many cities depend on a single private provider, which limits competition. Residents can choose a gigabit plan priced at 45 dollars per month. The network was officially switched on during the Harvest Festival weekend. Construction took 26 months from the first trench to the final connection. I should say that opinions on this varied a lot.
+
+Next, I want to focus on a few concrete points. Public networks raise questions about cost, ownership, and long-term maintenance. Crews used micro-trenching because it caused far less disruption to traffic than traditional digging. The project was financed by a municipal bond approved by the city council. It sounds simple, but it took a lot of effort to get right. Roughly 58 percent of connected households signed up within the first year. Let us keep going, because there is more to cover.
+
+Let me walk you through the details. The main contractor was a firm called Ironbridge Civil. Customer support is run from a small office in the old Tannery District. Right, so that covers that part. The Port Alder network passes 31,000 homes across 14 neighborhoods.
+
+That is all I wanted to cover today. Thank you very much for listening, and I am happy to take questions.

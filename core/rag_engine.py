@@ -120,6 +120,43 @@ Context from meeting transcript:
     return rag_chain
 
 
+# ---------------------------------------------------------------------------
+# Evaluation helpers: same prompt as the chains above, but they also expose the
+# retrieved chunks, which retrieval metrics and faithfulness need.
+# ---------------------------------------------------------------------------
+EVAL_PROMPT = ChatPromptTemplate.from_messages([
+    (
+        "system",
+        """You are an expert meeting assistant.
+
+Answer the user's question based ONLY on the meeting
+transcript context provided below.
+
+If the answer is not found in the context, say:
+"I could not find this information in the meeting transcript."
+
+Always be concise and precise.
+
+Context from meeting transcript:
+{context}""",
+    ),
+    ("human", "{question}"),
+])
+
+
+def generate_answer(question: str, docs, llm=None) -> str:
+    """Answer `question` from already-retrieved `docs` using the project's prompt."""
+    llm = llm or get_llm()
+    chain = EVAL_PROMPT | llm | StrOutputParser()
+    return chain.invoke({"context": format_docs(docs), "question": question})
+
+
+def answer_with_sources(retriever, question: str, llm=None) -> dict:
+    """Retrieve, generate, and return {"answer": str, "docs": list[Document]}."""
+    docs = retriever.invoke(question)
+    return {"answer": generate_answer(question, docs, llm), "docs": docs}
+
+
 # Ask a question about the meeting transcript
 def ask_question(rag_chain, question: str) -> str:
 

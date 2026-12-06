@@ -1,0 +1,17 @@
+=== RAG evaluation ===
+questions: 20 (20 answerable, 0 unanswerable)   scope: corpus   errors: 0
+
+Retrieval (answerable questions)
+   k | precision@k | recall@k |  MRR@k | NDCG@k
+   1 |       0.700 |    0.700 |  0.700 |  0.700
+   3 |       0.283 |    0.850 |  0.775 |  0.795
+   4 |       0.250 |    1.000 |  0.812 |  0.859
+   5 |       0.200 |    1.000 |  0.812 |  0.859
+  10 |       0.100 |    1.000 |  0.812 |  0.859
+
+Generation
+  faithfulness         0.950
+  answer_relevancy     0.906
+  answer_correctness   0.829
+  correct_refusal_rate_on_unanswerable         n/a
+  false_refusal_rate_on_answerable           0.000

@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Rajiv Menon, and today I will be talking about supply chain resilience at Orchard Motors. This session covers how Orchard Motors made its supply chain more resilient after last year's chip shortage. The global chip shortage showed how fragile modern manufacturing can be.
+
+Moving on to the next part. A modern car contains hundreds of electronic components from many different suppliers. The dashboard tracks 312 suppliers across 27 countries. I should say that opinions on this varied a lot. It now qualifies at least three suppliers for every critical component. Right, so that covers that part. The dual-sourcing program is called Project Keystone. This part took us longer to understand than we expected.
+
+Let me walk you through the details. Resilience means being able to keep producing when something goes wrong. The new supplier-risk dashboard was built by the analytics team led by Greta Holm. Okay, let me take a breath before the next point. Orchard's largest remaining risk is rare-earth magnets sourced from the Karuzi region. Before the changes, the company relied on a single supplier for 70 percent of its microcontrollers.
+
+Next, I want to focus on a few concrete points. The second phase of the program finishes in the first quarter of next year. A colleague of mine liked to call this the quiet part of the project. Safety stock of critical chips was raised from 3 weeks to 10 weeks. That brings me to the next topic. Holding more stock increased costs, but management accepted this because a single day of halted production costs 1.4 million dollars.
+
+I think that wraps things up. Thanks for your time, and please reach out if you want to discuss any of this.

@@ -24,6 +24,9 @@ sentence-transformers>=3.0.0      # HuggingFace embedding models
 langchain-huggingface>=0.0.3      # LangChain ↔ HuggingFace embeddings bridge
 huggingface-hub>=0.23.0           # Model downloading from HuggingFace Hub
 tiktoken>=0.7.0                   # Token counting for text splitting
+langchain-chroma>=0.1.0           # Chroma integration used in core/vector_store.py
+langchain-text-splitters>=0.2.0   # RecursiveCharacterTextSplitter
+langchain-ollama>=0.1.0           # ChatOllama (local Qwen) used in core/rag_engine.py; also the default eval judge
 
 # ── Streamlit UI ──────────────────────────────────────────────────────────────
 streamlit>=1.35.0

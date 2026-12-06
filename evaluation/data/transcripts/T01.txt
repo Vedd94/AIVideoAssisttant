@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Dr. Anika Rao, and today I will be talking about training a compact language model for customer support. Lumen Labs is a mid-sized research group, and this talk covers how we trained a small model called Tern-7. Customer support teams handle thousands of repetitive questions every week, and automation can free them for harder cases.
+
+Next, I want to focus on a few concrete points. Smaller language models are cheaper to run, but they need very careful data preparation. The evaluation lead, Tomas Weiler, insisted on human review for the first two thousand responses. Let us keep going, because there is more to cover. The team chose a small model because customer devices needed answers offline, without any network connection. That part is often misunderstood. The training data was drawn mainly from a curated corpus named Kestrel-Docs, which contains support articles and manuals. I should say that opinions on this varied a lot.
+
+Here is where it gets interesting. Our group has worked on conversational systems for several years. The public beta is scheduled for the second week of March. Hopefully that gives you a feel for the scale of it. The Lumen Labs model, called Tern-7, has exactly 700 million parameters. After quantization, the model file shrank to 410 megabytes.
+
+Now for some specifics. On the internal benchmark, Tern-7 reached an accuracy of 84.2 percent on intent classification. It sounds simple, but it took a lot of effort to get right. Quantization to four bits was handled by an in-house tool called Pebble. Training Tern-7 took eleven days on a cluster of 64 accelerators. Many people ask me about this, so I want to be clear.
+
+I think that wraps things up. Thanks for your time, and please reach out if you want to discuss any of this.

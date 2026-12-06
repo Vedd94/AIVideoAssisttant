@@ -1,0 +1,47 @@
+{
+  "num_questions": 200,
+  "num_transcripts": 20,
+  "answerable": 180,
+  "unanswerable": 20,
+  "by_domain": {
+    "AI": 30,
+    "Technology": 30,
+    "Science": 40,
+    "History": 30,
+    "Business": 30,
+    "Education": 20,
+    "Health": 10,
+    "Environment": 10
+  },
+  "by_type": {
+    "numeric": 75,
+    "entity": 62,
+    "reason": 21,
+    "date": 22,
+    "unanswerable": 20
+  },
+  "transcript_words": {
+    "T01": 306,
+    "T02": 286,
+    "T03": 280,
+    "T04": 289,
+    "T05": 262,
+    "T06": 306,
+    "T07": 272,
+    "T08": 287,
+    "T09": 262,
+    "T10": 262,
+    "T11": 273,
+    "T12": 273,
+    "T13": 289,
+    "T14": 277,
+    "T15": 258,
+    "T16": 290,
+    "T17": 265,
+    "T18": 271,
+    "T19": 248,
+    "T20": 276
+  },
+  "total_words": 5532,
+  "seed": 2026
+}

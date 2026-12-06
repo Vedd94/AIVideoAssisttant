@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Rohan Desai, and today I will be talking about computer vision for crop monitoring. GreenField Analytics uses drones and computer vision to monitor wheat fields, and I will explain how it works. Crop diseases can spread quickly if they are not detected early.
+
+Here is where it gets interesting. Farmers have traditionally scouted fields on foot, which is slow and tiring. Farmers receive alerts through a mobile app called FieldNote. The detection model is a lightweight network named Sprout-Net. Okay, let me take a breath before the next point. The labeling work was done in partnership with the Agrarian College of Pune. I should say that opinions on this varied a lot.
+
+Now for some specifics. Computer vision has become practical for agriculture thanks to cheaper cameras and better models. Images are captured at dawn because low-angle light avoids harsh shadows on the leaves. The drones fly at an altitude of 40 meters and cover 120 hectares per flight. Let me give you a little more context here. The service expands to rice farms in the monsoon season of next year. It is easy to overlook this, but it matters.
+
+Here is where it gets interesting. Sprout-Net identifies rust disease with a recall of 91 percent. We discussed this at length as a team. The training set contains 58,000 labeled leaf images collected over three growing seasons. A pilot with 14 farms reduced fungicide use by 22 percent. I will share the slides afterwards for anyone who wants to look closer.
+
+I think that wraps things up. Thanks for your time, and please reach out if you want to discuss any of this.

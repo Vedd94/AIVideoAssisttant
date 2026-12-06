@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Professor Elena Marchetti, and today I will be talking about review boards for clinical AI tools. I will describe how the Halden Health Network set up an oversight board for its clinical AI tools. Hospitals increasingly rely on software that suggests diagnoses or prioritizes patients.
+
+Next, I want to focus on a few concrete points. Trust in such tools depends on transparency about how they were tested. In its first year, the board reviewed 23 tools and rejected 6 of them. I think this is where people usually start to get curious. Every proposed tool must pass a bias audit covering at least five demographic groups. The most common reason for rejection was missing validation data, which affected 4 of the 6 rejections.
+
+Let me walk you through the details. Oversight bodies have existed in medicine for decades, for example for clinical trials. The Halden review board has nine members, including two patient representatives. Okay, let me take a breath before the next point. Audits are repeated every six months because patient populations drift over time. We discussed this at length as a team. Rejected tools are logged in a public register hosted on the network's website.
+
+Let me walk you through the details. The checklist used for audits is called the Beacon Framework. The board holds its public meetings on the first Thursday of every month. You will see why this matters in a moment. The board is chaired by Dr. Ibrahim Osei, a former radiologist. Let us keep going, because there is more to cover.
+
+I think that wraps things up. Thanks for your time, and please reach out if you want to discuss any of this.

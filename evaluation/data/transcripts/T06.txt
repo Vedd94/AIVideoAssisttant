@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Priya Nambiar, and today I will be talking about a postmortem of a credential-stuffing attack. This is a blameless postmortem of the credential-stuffing incident that hit Cobalt Retail last spring. Credential stuffing is an attack in which stolen username and password pairs are tried against other websites.
+
+Here is where it gets interesting. A blameless postmortem focuses on systems and processes rather than on individuals. The team blocked the traffic by enabling a rate limiter in the Gatekeeper service. The attack succeeded because many customers reused passwords that had leaked in an earlier breach at another site. That was one of the more surprising parts of the work. Of those attempts, 1,840 succeeded in reaching customer accounts.
+
+Next, I want to focus on a few concrete points. Retail platforms are especially attractive targets because accounts often hold saved details. Attackers tried about 2.3 million login attempts over a period of six hours. Let me give you a little more context here. The follow-up audit is due at the end of the third quarter. Hopefully that gives you a feel for the scale of it. After the incident, the company made multi-factor authentication mandatory for all accounts holding stored payment cards.
+
+Now for some specifics. The anomaly was first spotted by an on-call engineer named Jonas Petrov. We discussed this at length as a team. It took 47 minutes from the first alert to blocking the offending traffic. It sounds simple, but it took a lot of effort to get right. Affected customers were required to reset passwords and were offered a free year of the Aegis monitoring service. I should say that opinions on this varied a lot.
+
+That is all I wanted to cover today. Thank you very much for listening, and I am happy to take questions.

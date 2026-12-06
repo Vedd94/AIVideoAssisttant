@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Dr. Sofia Kallas, and today I will be talking about a quantum-secured network pilot. Orion Telecom ran a pilot of a quantum-secured link between two data centers, and I will summarize the results. Quantum communication promises encryption that cannot be broken by future computers.
+
+Let me walk you through the details. Most quantum experiments happen in laboratories, so field trials are rare and valuable. Over the 90-day trial, the link achieved an uptime of 97.5 percent. That part is often misunderstood. Signal loss limits the distance, because photons are absorbed as they travel through the fiber. Secret keys were generated at a rate of 3.4 kilobits per second. We discussed this at length as a team.
+
+Moving on to the next part. Telecom operators are watching this technology closely. The link spans 52 kilometers of existing optical fiber between the Ridgeway and Calloway data centers. Looking back, we would explain this slightly differently today. The hardware was supplied by a startup called Photonic Harbor. The first customer to test the link was a regional bank named Savanna Trust. A colleague of mine liked to call this the quiet part of the project.
+
+Let us start with the basics. The detectors must be cooled to minus 40 degrees Celsius. Let me give you a little more context here. The pilot uses a protocol called Lattice-QKD for key distribution. I will come back to this point later. Commercial service is planned to begin in the autumn of 2028. I know that is a lot of detail, so let me pause for a moment.
+
+That is all I wanted to cover today. Thank you very much for listening, and I am happy to take questions.

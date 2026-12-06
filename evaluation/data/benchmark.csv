@@ -1,0 +1,201 @@
+id,doc_id,domain,type,question,ground_truth,answer_key,answerable
+Q001,T01,AI,numeric,How many parameters does the Tern-7 model have?,"The Lumen Labs model, called Tern-7, has exactly 700 million parameters.",700 million,True
+Q002,T01,AI,numeric,How long did training Tern-7 take?,Training Tern-7 took eleven days on a cluster of 64 accelerators.,eleven days,True
+Q003,T01,AI,entity,Which corpus supplied most of the training data?,"The training data was drawn mainly from a curated corpus named Kestrel-Docs, which contains support articles and manuals.",Kestrel-Docs,True
+Q004,T01,AI,reason,Why did the team choose a small model?,"The team chose a small model because customer devices needed answers offline, without any network connection.",offline,True
+Q005,T01,AI,numeric,What accuracy did Tern-7 reach on intent classification?,"On the internal benchmark, Tern-7 reached an accuracy of 84.2 percent on intent classification.",84.2 percent,True
+Q006,T01,AI,entity,What tool performed the four-bit quantization?,Quantization to four bits was handled by an in-house tool called Pebble.,Pebble,True
+Q007,T01,AI,numeric,How large was the model file after quantization?,"After quantization, the model file shrank to 410 megabytes.",410 megabytes,True
+Q008,T01,AI,entity,Who insisted on human review of the early responses?,"The evaluation lead, Tomas Weiler, insisted on human review for the first two thousand responses.",Tomas Weiler,True
+Q009,T01,AI,date,When is the public beta scheduled?,The public beta is scheduled for the second week of March.,second week of March,True
+Q010,T01,AI,unanswerable,What was the total budget allocated to the Tern-7 project?,I could not find this information in the meeting transcript.,,False
+Q011,T02,AI,numeric,How many members does the Halden review board have?,"The Halden review board has nine members, including two patient representatives.",nine members,True
+Q012,T02,AI,entity,Who chairs the review board?,"The board is chaired by Dr. Ibrahim Osei, a former radiologist.",Dr. Ibrahim Osei,True
+Q013,T02,AI,numeric,How many demographic groups must a bias audit cover at minimum?,Every proposed tool must pass a bias audit covering at least five demographic groups.,five demographic groups,True
+Q014,T02,AI,reason,Why are audits repeated every six months?,Audits are repeated every six months because patient populations drift over time.,patient populations drift,True
+Q015,T02,AI,entity,What is the audit checklist called?,The checklist used for audits is called the Beacon Framework.,Beacon Framework,True
+Q016,T02,AI,numeric,How many tools did the board review in its first year?,"In its first year, the board reviewed 23 tools and rejected 6 of them.",23 tools,True
+Q017,T02,AI,date,When does the board hold its public meetings?,The board holds its public meetings on the first Thursday of every month.,first Thursday,True
+Q018,T02,AI,entity,Where are rejected tools logged?,Rejected tools are logged in a public register hosted on the network's website.,public register,True
+Q019,T02,AI,reason,What was the most common reason for rejecting tools?,"The most common reason for rejection was missing validation data, which affected 4 of the 6 rejections.",missing validation data,True
+Q020,T02,AI,unanswerable,What salary does the board chair receive?,I could not find this information in the meeting transcript.,,False
+Q021,T03,AI,numeric,At what altitude do the drones fly?,The drones fly at an altitude of 40 meters and cover 120 hectares per flight.,40 meters,True
+Q022,T03,AI,entity,What is the detection model called?,The detection model is a lightweight network named Sprout-Net.,Sprout-Net,True
+Q023,T03,AI,numeric,What recall does Sprout-Net achieve for rust disease?,Sprout-Net identifies rust disease with a recall of 91 percent.,91 percent,True
+Q024,T03,AI,numeric,How many labeled leaf images are in the training set?,"The training set contains 58,000 labeled leaf images collected over three growing seasons.","58,000",True
+Q025,T03,AI,reason,Why are the images captured at dawn?,Images are captured at dawn because low-angle light avoids harsh shadows on the leaves.,harsh shadows,True
+Q026,T03,AI,entity,Which app delivers alerts to farmers?,Farmers receive alerts through a mobile app called FieldNote.,FieldNote,True
+Q027,T03,AI,numeric,By how much did fungicide use fall in the pilot?,A pilot with 14 farms reduced fungicide use by 22 percent.,22 percent,True
+Q028,T03,AI,entity,Which institution partnered on the labeling work?,The labeling work was done in partnership with the Agrarian College of Pune.,Agrarian College of Pune,True
+Q029,T03,AI,date,When will the service expand to rice farms?,The service expands to rice farms in the monsoon season of next year.,monsoon season,True
+Q030,T03,AI,unanswerable,What is the price of one of the drones?,I could not find this information in the meeting transcript.,,False
+Q031,T04,Technology,numeric,How long is the quantum link?,The link spans 52 kilometers of existing optical fiber between the Ridgeway and Calloway data centers.,52 kilometers,True
+Q032,T04,Technology,entity,Which key distribution protocol does the pilot use?,The pilot uses a protocol called Lattice-QKD for key distribution.,Lattice-QKD,True
+Q033,T04,Technology,numeric,At what rate were secret keys generated?,Secret keys were generated at a rate of 3.4 kilobits per second.,3.4 kilobits per second,True
+Q034,T04,Technology,reason,Why does signal loss limit the link distance?,"Signal loss limits the distance, because photons are absorbed as they travel through the fiber.",photons are absorbed,True
+Q035,T04,Technology,numeric,To what temperature must the detectors be cooled?,The detectors must be cooled to minus 40 degrees Celsius.,minus 40 degrees,True
+Q036,T04,Technology,entity,Which company supplied the hardware?,The hardware was supplied by a startup called Photonic Harbor.,Photonic Harbor,True
+Q037,T04,Technology,numeric,What uptime did the link achieve during the trial?,"Over the 90-day trial, the link achieved an uptime of 97.5 percent.",97.5 percent,True
+Q038,T04,Technology,entity,Which customer first tested the link?,The first customer to test the link was a regional bank named Savanna Trust.,Savanna Trust,True
+Q039,T04,Technology,date,When is commercial service planned to begin?,Commercial service is planned to begin in the autumn of 2028.,autumn of 2028,True
+Q040,T04,Technology,unanswerable,How many engineers worked on the pilot?,I could not find this information in the meeting transcript.,,False
+Q041,T05,Technology,numeric,How many homes does the network pass?,"The Port Alder network passes 31,000 homes across 14 neighborhoods.","31,000 homes",True
+Q042,T05,Technology,numeric,How many months did construction take?,Construction took 26 months from the first trench to the final connection.,26 months,True
+Q043,T05,Technology,entity,Who was the main contractor?,The main contractor was a firm called Ironbridge Civil.,Ironbridge Civil,True
+Q044,T05,Technology,reason,Why did crews use micro-trenching?,Crews used micro-trenching because it caused far less disruption to traffic than traditional digging.,less disruption to traffic,True
+Q045,T05,Technology,numeric,How much does the gigabit plan cost per month?,Residents can choose a gigabit plan priced at 45 dollars per month.,45 dollars,True
+Q046,T05,Technology,numeric,What share of connected households signed up within the first year?,Roughly 58 percent of connected households signed up within the first year.,58 percent,True
+Q047,T05,Technology,entity,How was the project financed?,The project was financed by a municipal bond approved by the city council.,municipal bond,True
+Q048,T05,Technology,entity,Where is customer support run from?,Customer support is run from a small office in the old Tannery District.,Tannery District,True
+Q049,T05,Technology,date,When was the network officially switched on?,The network was officially switched on during the Harvest Festival weekend.,Harvest Festival weekend,True
+Q050,T05,Technology,unanswerable,What is the upload speed of the cheapest plan?,I could not find this information in the meeting transcript.,,False
+Q051,T06,Technology,numeric,How many login attempts did the attackers make?,Attackers tried about 2.3 million login attempts over a period of six hours.,2.3 million,True
+Q052,T06,Technology,numeric,How many attempts succeeded in reaching customer accounts?,"Of those attempts, 1,840 succeeded in reaching customer accounts.","1,840",True
+Q053,T06,Technology,reason,Why did the attack succeed?,The attack succeeded because many customers reused passwords that had leaked in an earlier breach at another site.,reused passwords,True
+Q054,T06,Technology,entity,Who first spotted the anomaly?,The anomaly was first spotted by an on-call engineer named Jonas Petrov.,Jonas Petrov,True
+Q055,T06,Technology,numeric,How long did it take to block the offending traffic after the first alert?,It took 47 minutes from the first alert to blocking the offending traffic.,47 minutes,True
+Q056,T06,Technology,entity,Which service was used to enable rate limiting?,The team blocked the traffic by enabling a rate limiter in the Gatekeeper service.,Gatekeeper,True
+Q057,T06,Technology,entity,What monitoring service was offered to affected customers?,Affected customers were required to reset passwords and were offered a free year of the Aegis monitoring service.,Aegis,True
+Q058,T06,Technology,entity,What new requirement applies to accounts with stored payment cards?,"After the incident, the company made multi-factor authentication mandatory for all accounts holding stored payment cards.",multi-factor authentication,True
+Q059,T06,Technology,date,When is the follow-up audit due?,The follow-up audit is due at the end of the third quarter.,end of the third quarter,True
+Q060,T06,Technology,unanswerable,Which country were the attackers based in?,I could not find this information in the meeting transcript.,,False
+Q061,T07,Science,numeric,What is the maximum depth of the Selkirk Trench?,"The Selkirk Trench reaches a maximum depth of 7,420 meters.","7,420 meters",True
+Q062,T07,Science,entity,What was the research vessel called?,The expedition sailed aboard a research vessel named the Meridian Star.,Meridian Star,True
+Q063,T07,Science,numeric,How much seafloor did the sonar mapping cover?,"Sonar mapping covered 18,000 square kilometers of seafloor in 33 days.","18,000 square kilometers",True
+Q064,T07,Science,entity,Which submersible dove to the trench floor?,An autonomous submersible called Lantern dove to the trench floor.,Lantern,True
+Q065,T07,Science,numeric,What was the water temperature at the bottom?,Water temperature at the bottom was measured at 1.8 degrees Celsius.,1.8 degrees Celsius,True
+Q066,T07,Science,entity,What nickname was given to the newly found sea cucumber?,The team discovered a translucent sea cucumber that they nicknamed the ghost cucumber.,ghost cucumber,True
+Q067,T07,Science,reason,Why did the team suspect hydrothermal vents?,Hydrothermal vents were suspected because the sonar showed unusual mounds on the trench wall.,unusual mounds,True
+Q068,T07,Science,numeric,How large was the grant that funded the expedition?,The expedition was funded by a grant of twelve million dollars from the Oceanic Futures Fund.,twelve million dollars,True
+Q069,T07,Science,date,When will the data be released to the public?,Data release to the public is planned for early January.,early January,True
+Q070,T07,Science,unanswerable,How many crew members were on board the vessel?,I could not find this information in the meeting transcript.,,False
+Q071,T08,Science,numeric,What is the floor area of the greenhouse?,The Red Garden greenhouse has a floor area of 36 square meters.,36 square meters,True
+Q072,T08,Science,entity,What is the main crop?,The main crop is a dwarf variety of potato called Ember Gold.,Ember Gold,True
+Q073,T08,Science,numeric,How many hours per day are the LED panels on?,Plants are lit by LED panels running for 16 hours each day.,16 hours,True
+Q074,T08,Science,reason,Why is the soil made of crushed basalt and compost?,The soil is a mix of crushed basalt and compost because it imitates Martian regolith while still supporting microbes.,imitates Martian regolith,True
+Q075,T08,Science,numeric,How many kilograms of potatoes did the first harvest produce?,The first harvest produced 112 kilograms of potatoes.,112 kilograms,True
+Q076,T08,Science,entity,Which system recycles the water?,"Water is recycled by a system called Aqualoop, which recovers 95 percent of moisture.",Aqualoop,True
+Q077,T08,Science,numeric,At what level is carbon dioxide kept inside the dome?,"Carbon dioxide inside the dome is kept at 1,200 parts per million.","1,200 parts per million",True
+Q078,T08,Science,entity,Who is responsible for the daily plant health checks?,Crew member Yuki Tanabe is responsible for daily plant health checks.,Yuki Tanabe,True
+Q079,T08,Science,date,When does the next growing cycle begin?,The next growing cycle begins in the first week of June.,first week of June,True
+Q080,T08,Science,unanswerable,How much electricity does the greenhouse consume?,I could not find this information in the meeting transcript.,,False
+Q081,T09,Science,numeric,How many sites did the study sample?,The study sampled soil at 240 sites across four countries.,240 sites,True
+Q082,T09,Science,numeric,From what depth was each sample collected?,Each sample was collected from a depth of 15 centimeters.,15 centimeters,True
+Q083,T09,Science,entity,Which platform was used for DNA sequencing?,DNA sequencing was carried out on a platform called Helix-9.,Helix-9,True
+Q084,T09,Science,numeric,How many distinct bacterial species were identified?,"Researchers identified more than 9,000 distinct bacterial species in the samples.","9,000",True
+Q085,T09,Science,reason,Why did sites with more plant diversity hold richer microbial communities?,Sites with more plant diversity held richer microbial communities because varied roots release a wider range of nutrients.,varied roots,True
+Q086,T09,Science,entity,Which bacterial group was the most abundant?,The most abundant group was a bacterial cluster the team labeled Cluster Delta.,Cluster Delta,True
+Q087,T09,Science,numeric,How much did fungal diversity drop in fertilized plots?,Fertilized plots showed a 30 percent drop in fungal diversity.,30 percent,True
+Q088,T09,Science,entity,Who was the lead statistician?,The lead statistician on the project was Dr. Arvid Lindgren.,Dr. Arvid Lindgren,True
+Q089,T09,Science,date,When will the full dataset be published?,The full dataset will be published in the spring issue of the Journal of Living Soils.,spring issue,True
+Q090,T09,Science,unanswerable,What was the total cost of the sequencing?,I could not find this information in the meeting transcript.,,False
+Q091,T10,Science,numeric,How wide is the SPARK-2 plasma chamber?,"The Solstice prototype, called SPARK-2, confines plasma in a chamber 3.5 meters wide.",3.5 meters,True
+Q092,T10,Science,numeric,How long was the plasma sustained in the longest run?,"In the longest run, the plasma was sustained for 41 seconds.",41 seconds,True
+Q093,T10,Science,numeric,What peak temperature did the plasma reach?,The plasma reached a peak temperature of 110 million degrees Celsius.,110 million degrees,True
+Q094,T10,Science,entity,Which superconductor are the coils made from?,Magnetic confinement uses coils made from a high-temperature superconductor named REBCO.,REBCO,True
+Q095,T10,Science,reason,Why does the team use deuterium and tritium fuel?,The team uses deuterium and tritium fuel because that mixture ignites at the lowest temperature.,ignites at the lowest temperature,True
+Q096,T10,Science,numeric,What value did the energy gain factor reach in the best experiment?,"The energy gain factor, known as Q, reached 0.8 in the best experiment.",0.8,True
+Q097,T10,Science,entity,What material is the neutron shield made of?,A neutron shield made of borated concrete protects the control room.,borated concrete,True
+Q098,T10,Science,entity,Who is the project director?,The project director is Imani Achterberg.,Imani Achterberg,True
+Q099,T10,Science,date,By when does the team aim to reach a gain factor above 1?,The team aims to reach a gain factor above 1 by the end of next year.,end of next year,True
+Q100,T10,Science,unanswerable,How much did the SPARK-2 prototype cost to build?,I could not find this information in the meeting transcript.,,False
+Q101,T11,History,date,In what year was the Harbor League founded?,The Harbor League was founded in the year 1241 by merchants from three towns.,1241,True
+Q102,T11,History,numeric,How many member towns did the League have at its peak?,"At its peak, the League included 42 member towns.",42 member towns,True
+Q103,T11,History,entity,What was the League's administrative center?,Its administrative center was the city of Korvenhaven.,Korvenhaven,True
+Q104,T11,History,entity,What was the League's most valuable export?,"The League's most valuable export was salted herring, packed in oak barrels.",salted herring,True
+Q105,T11,History,reason,Why did members form the alliance?,Members formed the alliance because pirates and heavy tolls threatened individual merchants.,pirates and heavy tolls,True
+Q106,T11,History,entity,Which council settled disputes among members?,Disputes among members were settled by a council called the Assembly of Anchors.,Assembly of Anchors,True
+Q107,T11,History,numeric,How often did the Assembly meet?,The Assembly met once every three years.,every three years,True
+Q108,T11,History,date,When did the League decline after a naval defeat?,The League declined after a naval defeat in 1398.,1398,True
+Q109,T11,History,entity,Who wrote the trade ledgers?,"Its trade ledgers, now kept in the Korvenhaven archive, were written by a clerk named Odilia Brandt.",Odilia Brandt,True
+Q110,T11,History,unanswerable,How many ships did the League own?,I could not find this information in the meeting transcript.,,False
+Q111,T12,History,date,In what year was the Printing Reform decreed?,The Printing Reform was decreed by King Aldric III in 1587.,1587,True
+Q112,T12,History,numeric,How many licensed print shops existed before the reform?,"Before the reform, only 7 licensed print shops existed in the whole kingdom.",7 licensed print shops,True
+Q113,T12,History,numeric,How many print shops were there within a decade of the reform?,"Within a decade, the number of shops rose to 64.",64,True
+Q114,T12,History,reason,Why did the king support the reform?,The king supported the reform because he wanted standardized legal texts across all provinces.,standardized legal texts,True
+Q115,T12,History,entity,What was the first book printed under the reform?,The first book printed under the reform was a law code known as the Codex Lumina.,Codex Lumina,True
+Q116,T12,History,entity,Which guild opposed the reform?,"A guild named the Brotherhood of Scribes opposed the reform, fearing the loss of their livelihood.",Brotherhood of Scribes,True
+Q117,T12,History,numeric,To what level did literacy in the capital grow?,Literacy in the capital is estimated to have grown from about 10 percent to 25 percent in two generations.,25 percent,True
+Q118,T12,History,entity,Who was the most influential printer?,The most influential printer was a woman named Teodora Lisk.,Teodora Lisk,True
+Q119,T12,History,entity,Where was paper mainly imported from?,Paper was imported mainly from mills along the Serena River.,Serena River,True
+Q120,T12,History,unanswerable,What did a printed book cost?,I could not find this information in the meeting transcript.,,False
+Q121,T13,History,date,When was Whitcombe Observatory built?,Whitcombe Observatory was built in 1894.,1894,True
+Q122,T13,History,numeric,How wide is the lens of the main telescope?,The main telescope has a lens 61 centimeters across.,61 centimeters,True
+Q123,T13,History,entity,Who made the telescope?,The telescope was made by an optician named Cornelius Brae.,Cornelius Brae,True
+Q124,T13,History,numeric,How much did the restoration cost in total?,"The total restoration cost was 2.1 million pounds, mostly raised through public donations.",2.1 million pounds,True
+Q125,T13,History,reason,Why did the copper dome have to be replaced?,The copper dome had to be replaced because decades of rain had caused severe corrosion.,severe corrosion,True
+Q126,T13,History,entity,Which workshop fabricated the new dome panels?,The dome's new panels were fabricated by a workshop called Verdigris and Sons.,Verdigris and Sons,True
+Q127,T13,History,numeric,How many hours of work did volunteers contribute?,"Volunteers contributed more than 5,000 hours of work.","5,000 hours",True
+Q128,T13,History,entity,What school program does the observatory host?,The observatory now hosts a school program called Starlight Saturdays.,Starlight Saturdays,True
+Q129,T13,History,date,When is the reopening ceremony scheduled?,The reopening ceremony is scheduled for the summer solstice.,summer solstice,True
+Q130,T13,History,unanswerable,How many visitors does the observatory receive each year?,I could not find this information in the meeting transcript.,,False
+Q131,T14,Business,numeric,What was the revenue for the quarter?,"Revenue for the quarter was 184 million dollars, up 9 percent from last year.",184 million dollars,True
+Q132,T14,Business,numeric,What was the on-time delivery rate?,The on-time delivery rate improved to 96.3 percent.,96.3 percent,True
+Q133,T14,Business,entity,Which division grew the most?,"The biggest growth came from the cold-chain division, which handles temperature-controlled freight.",cold-chain division,True
+Q134,T14,Business,numeric,How many warehouses does the company have in total?,"The company opened two new warehouses, bringing the total to 38.",38,True
+Q135,T14,Business,reason,Why did operating margin fall?,Operating margin fell by one point because of higher fuel costs.,higher fuel costs,True
+Q136,T14,Business,entity,Which routing platform was adopted?,The routing software was upgraded to a platform called Compass Route.,Compass Route,True
+Q137,T14,Business,entity,Which port authority is the new partner?,A new partnership with the port authority of Dunmore will shorten customs clearance.,Dunmore,True
+Q138,T14,Business,numeric,What is the company's headcount?,"Headcount grew to 5,200 employees.","5,200 employees",True
+Q139,T14,Business,date,When will the board vote on the expansion plan?,The board will vote on the expansion plan in the second week of November.,second week of November,True
+Q140,T14,Business,unanswerable,What dividend per share is planned for this year?,I could not find this information in the meeting transcript.,,False
+Q141,T15,Business,numeric,How many subscribers did Brewline launch with?,Brewline launched with just 150 subscribers recruited through a newsletter.,150 subscribers,True
+Q142,T15,Business,numeric,What is the monthly churn?,Monthly churn stands at 4.5 percent.,4.5 percent,True
+Q143,T15,Business,entity,Where do the beans come from?,Our beans come from a cooperative of growers in the Mirador highlands.,Mirador highlands,True
+Q144,T15,Business,numeric,How much does the average subscriber pay per month?,The average subscriber pays 28 dollars per month.,28 dollars,True
+Q145,T15,Business,reason,Why did Brewline choose recyclable paper bags?,We chose recyclable paper bags because customers told us plastic packaging felt wasteful.,plastic packaging felt wasteful,True
+Q146,T15,Business,entity,Who runs the roasting facility?,Our roasting is done in a shared facility run by Cinder and Oak.,Cinder and Oak,True
+Q147,T15,Business,numeric,What is the customer acquisition cost?,"Customer acquisition cost is 19 dollars, which we recover in under three months.",19 dollars,True
+Q148,T15,Business,entity,Who leads product and flavor development?,"Our co-founder, Beatrix Lund, leads product and flavor development.",Beatrix Lund,True
+Q149,T15,Business,date,When does Brewline plan to open a tasting room?,We plan to open a physical tasting room in the spring.,in the spring,True
+Q150,T15,Business,unanswerable,How many employees does Brewline have?,I could not find this information in the meeting transcript.,,False
+Q151,T16,Business,numeric,What share of microcontrollers came from a single supplier before the changes?,"Before the changes, the company relied on a single supplier for 70 percent of its microcontrollers.",70 percent,True
+Q152,T16,Business,numeric,How many suppliers does it now qualify for every critical component?,It now qualifies at least three suppliers for every critical component.,three suppliers,True
+Q153,T16,Business,entity,What is the dual-sourcing program called?,The dual-sourcing program is called Project Keystone.,Project Keystone,True
+Q154,T16,Business,numeric,To how many weeks was the safety stock raised?,Safety stock of critical chips was raised from 3 weeks to 10 weeks.,10 weeks,True
+Q155,T16,Business,reason,Why did management accept the higher cost of holding more stock?,"Holding more stock increased costs, but management accepted this because a single day of halted production costs 1.4 million dollars.",halted production,True
+Q156,T16,Business,entity,Who led the team that built the supplier-risk dashboard?,The new supplier-risk dashboard was built by the analytics team led by Greta Holm.,Greta Holm,True
+Q157,T16,Business,numeric,How many suppliers does the dashboard track?,The dashboard tracks 312 suppliers across 27 countries.,312 suppliers,True
+Q158,T16,Business,entity,What is the largest remaining risk?,Orchard's largest remaining risk is rare-earth magnets sourced from the Karuzi region.,rare-earth magnets,True
+Q159,T16,Business,date,When does the second phase of the program finish?,The second phase of the program finishes in the first quarter of next year.,first quarter of next year,True
+Q160,T16,Business,unanswerable,Which supplier provides the microcontrollers?,I could not find this information in the meeting transcript.,,False
+Q161,T17,Education,numeric,How many required courses does the new curriculum have?,The new curriculum reduces the number of required courses from 40 to 32.,32,True
+Q162,T17,Education,entity,What is the capstone course called?,Every student now completes a capstone course called Integrated Inquiry.,Integrated Inquiry,True
+Q163,T17,Education,reason,Why did the college introduce the change?,The college introduced the change because employers reported graduates lacked experience working across disciplines.,across disciplines,True
+Q164,T17,Education,numeric,How many students were in the first cohort?,The first cohort of 620 students entered under the new program.,620 students,True
+Q165,T17,Education,entity,Who chaired the curriculum committee?,The curriculum committee was chaired by Professor Lazlo Hartmann.,Lazlo Hartmann,True
+Q166,T17,Education,numeric,What is the cap on introductory seminar sizes?,Class sizes for introductory seminars are capped at 18 students.,18 students,True
+Q167,T17,Education,entity,Which system do students use to log project work?,Students log their project work in an online portfolio system named Folio.,Folio,True
+Q168,T17,Education,numeric,What share of students rate the new courses as engaging?,Early surveys show 81 percent of students rate the new courses as engaging.,81 percent,True
+Q169,T17,Education,date,When will the full review of the program take place?,A full review of the program will take place after the first four years.,first four years,True
+Q170,T17,Education,unanswerable,What is the tuition fee under the new curriculum?,I could not find this information in the meeting transcript.,,False
+Q171,T18,Education,numeric,How many student tutors participated in the first year?,A total of 85 student tutors participated in the first year.,85 student tutors,True
+Q172,T18,Education,numeric,How many younger students did the tutors work with?,"Tutors worked with 340 younger students, mostly in math and reading.",340,True
+Q173,T18,Education,numeric,By how many points did average math scores rise?,Participating students raised their average math scores by 11 points.,11 points,True
+Q174,T18,Education,entity,Who was the program coordinator?,The program coordinator was a teacher named Marguerite Tran.,Marguerite Tran,True
+Q175,T18,Education,reason,Why were peer tutors chosen over adult volunteers?,Peer tutors were chosen over adult volunteers because younger students felt more comfortable asking questions.,more comfortable asking questions,True
+Q176,T18,Education,entity,What is the tutor training course called?,Tutors receive training through a short course called Teach to Learn.,Teach to Learn,True
+Q177,T18,Education,numeric,How long do the tutoring sessions run?,"Sessions run for 45 minutes, twice a week.",45 minutes,True
+Q178,T18,Education,entity,Which charity provided the funding?,"Funding came from a local charity, the Hollis Family Foundation.",Hollis Family Foundation,True
+Q179,T18,Education,date,When do applications for next year's tutors open?,Applications for next year's tutors open in the first week of September.,first week of September,True
+Q180,T18,Education,unanswerable,How many other schools plan to adopt the program?,I could not find this information in the meeting transcript.,,False
+Q181,T19,Health,numeric,How many villages does the service cover?,The service now covers 19 villages within a 90-kilometer radius.,19 villages,True
+Q182,T19,Health,entity,Which app do patients use to connect?,"Patients connect through tablets installed in community centers, using an app called CareLink.",CareLink,True
+Q183,T19,Health,numeric,What is the average waiting time for a consultation now?,Average waiting time for a consultation dropped from nine days to two days.,two days,True
+Q184,T19,Health,reason,Why were tablets placed in community centers?,Tablets were placed in community centers because many households lacked reliable internet.,lacked reliable internet,True
+Q185,T19,Health,numeric,How many remote consultations were held in the first six months?,"In the first six months, doctors held 4,300 remote consultations.","4,300",True
+Q186,T19,Health,entity,What are the local health workers who help patients called?,"Local health workers, called Bridge Aides, help patients operate the tablets.",Bridge Aides,True
+Q187,T19,Health,numeric,What average rating did patient satisfaction surveys give?,Patient satisfaction surveys gave the service an average of 4.6 out of 5.,4.6 out of 5,True
+Q188,T19,Health,entity,Who donated equipment to the program?,The program received equipment donations from the Alderman Trust.,Alderman Trust,True
+Q189,T19,Health,date,When does the second phase begin?,A second phase adding eye screening begins in January.,January,True
+Q190,T19,Health,unanswerable,How much does a consultation cost the patient?,I could not find this information in the meeting transcript.,,False
+Q191,T20,Environment,numeric,How much warmer is downtown Marlow than surrounding farmland?,Downtown Marlow is up to 6 degrees Celsius warmer than surrounding farmland on summer afternoons.,6 degrees,True
+Q192,T20,Environment,numeric,How many trees does the plan call for planting?,"The plan calls for planting 25,000 trees over five years.","25,000 trees",True
+Q193,T20,Environment,entity,Which initiative produced the heat map?,Priority neighborhoods were identified using a heat map produced by the Cooler Streets initiative.,Cooler Streets,True
+Q194,T20,Environment,reason,Why are reflective white roofs encouraged?,Reflective white roofs are encouraged because they bounce sunlight away instead of absorbing it.,bounce sunlight away,True
+Q195,T20,Environment,numeric,How large is the subsidy for a cool roof?,Property owners can receive a subsidy of 15 dollars per square meter for a cool roof.,15 dollars,True
+Q196,T20,Environment,entity,Who heads the Office of Climate Resilience?,"The plan will be managed by the Office of Climate Resilience, headed by Tobias Neumann.",Tobias Neumann,True
+Q197,T20,Environment,numeric,How many water-mist stations will be placed at bus hubs?,Ten new public water-mist stations will be placed at bus hubs.,Ten new,True
+Q198,T20,Environment,numeric,What share of the downtown area do parks account for?,Parks account for just 8 percent of the downtown area today.,8 percent,True
+Q199,T20,Environment,date,When will the first trees be planted?,The first trees will be planted in the autumn.,autumn,True
+Q200,T20,Environment,unanswerable,What is the total budget of the plan?,I could not find this information in the meeting transcript.,,False

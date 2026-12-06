@@ -1,0 +1,9 @@
+Hello everyone, and welcome. My name is Dr. Nadia Pruitt, and today I will be talking about a compact fusion prototype. Solstice Energy has built a compact fusion prototype, and I will walk through where it stands. Fusion powers the sun by merging light atomic nuclei and releasing energy.
+
+Now for some specifics. The challenge is to hold extremely hot plasma steady long enough to harvest that energy. The energy gain factor, known as Q, reached 0.8 in the best experiment. A neutron shield made of borated concrete protects the control room. The plasma reached a peak temperature of 110 million degrees Celsius.
+
+Let us start with the basics. Compact designs could make fusion plants cheaper and faster to build. The team uses deuterium and tritium fuel because that mixture ignites at the lowest temperature. In the longest run, the plasma was sustained for 41 seconds. I will share the slides afterwards for anyone who wants to look closer. The team aims to reach a gain factor above 1 by the end of next year. Let me give you a little more context here.
+
+Next, I want to focus on a few concrete points. The project director is Imani Achterberg. Many people ask me about this, so I want to be clear. Magnetic confinement uses coils made from a high-temperature superconductor named REBCO. The Solstice prototype, called SPARK-2, confines plasma in a chamber 3.5 meters wide. That part is often misunderstood.
+
+That is all I wanted to cover today. Thank you very much for listening, and I am happy to take questions.
